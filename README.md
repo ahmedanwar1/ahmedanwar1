@@ -39,7 +39,8 @@
 -->
 ### 📫 Reach Me
 
-Feel free to reach out for collaboration, opportunities, or just a tech discussion 👇 I respond within 24 hours 😀 
+Feel free to reach out for collaboration, opportunities, or just a tech discussion 👇 
+I respond within 24 hours 😀 
 
 - 📧 Email: ahmedanwar9060@gmail.com
 - 💼 LinkedIn: https://linkedin.com/in/ahmedanwar1 
