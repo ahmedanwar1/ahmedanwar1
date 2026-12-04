@@ -3,7 +3,7 @@
 <br/>
 
 ### <img  align="right" src="https://github.com/ahmedanwar1/ahmedanwar1/blob/main/images/img1.gif" width="30%"/>
-
+<!--
 ### About Me  
 - 💻 Backend-focused Software Engineer
 - 🌌 Open-source contributor
@@ -15,6 +15,15 @@
 - 🚀 Always learning new tech
 
 <br/>
+-->
+### About Me
+
+💻 Backend Software Engineer & Open-Source Contributor  
+⚙️ Passionate about scalable systems and solving complex problems  
+🧠 Into algorithms, concurrency & system design  
+🚀 Always curious, always learning
+
+
 
 <!-- <img align="right" src="https://raw.githubusercontent.com/SP-XD/SP-XD/main/images/linux_rounded.gif" width="120" /> -->
 <!-- <img align="right" src="./images/messi.gif" width="170"/> -->
